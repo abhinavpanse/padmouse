@@ -1,0 +1,5 @@
+build/
+*.zip
+.DS_Store
+# Personal setup notes (device addresses, local config); never published.
+CLAUDE.local.md
