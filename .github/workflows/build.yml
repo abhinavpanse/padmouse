@@ -11,7 +11,7 @@ permissions:
 
 jobs:
   build:
-    runs-on: macos-15
+    runs-on: macos-15-intel  # arm64 runners were stuck in a capacity queue; the build cross-compiles both slices
     steps:
       - uses: actions/checkout@v4
       - name: Build universal app (ad hoc signature)
