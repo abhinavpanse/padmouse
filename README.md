@@ -71,7 +71,7 @@ If you build from source without an Apple Development signing identity, the app 
 macOS's own dictation can't be started from another app, so PadMouse holds a dictation app's push-to-talk key while you hold the mic button. Choose what it holds in the menu under **Mic Button**:
 
 - **FluidVoice** (the default when it is installed): PadMouse reads FluidVoice's dictation shortcut from its settings on every press, so you can change the shortcut in FluidVoice without touching PadMouse. Set FluidVoice to *hold* (push-to-talk) mode. Holding L2 or R2 before the mic button uses FluidVoice's Command Mode shortcut instead. FluidVoice is free and open source: `brew install --cask fluidvoice`.
-- **Hold Right Option** or **Hold Fn / 🌐**: for other dictation apps (Superwhisper, Wispr Flow, VoiceInk and others). Set that app's push-to-talk key to the same key.
+- **Hold Right Option** or **Hold Fn / 🌐**: for other dictation apps with a hold-to-talk key, such as Superwhisper, Wispr Flow or VoiceInk (these should work but are untested). Set that app's push-to-talk key to the same key.
 - **Off** (the default when FluidVoice isn't installed): the mic button does nothing.
 
 **The controller's own microphone works only over USB.** macOS exposes the DualSense mic as a USB audio device ("DualSense Wireless Controller"). Over Bluetooth it doesn't appear at all, and your dictation app uses the Mac's microphone instead. To use the controller mic, plug in the cable and pick it in your dictation app's microphone setting. To check that macOS sees it:
